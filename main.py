@@ -33,7 +33,8 @@ def calculate(numbers):
     sum_axis2 = np.sum(matrix, axis=1).tolist()
     sum_flat = np.sum(matrix).item()
 
-    # Retorna tudo como o freeCodeCamp exige
+    # Retorna tudo
+
     return {
         'mean': [mean_axis1, mean_axis2, mean_flat],
         'variance': [var_axis1, var_axis2, var_flat],
